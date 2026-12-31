@@ -69,4 +69,4 @@
 
 ## 许可证
 
-[MIT LICENSE](https://github.com/YaKun9/YYS-AutoHelpMe/blob/main/LICENSE)
+[MITNC-1.1](https://github.com/YaKun9/YYS-AutoHelpMe/blob/main/LICENSE)
